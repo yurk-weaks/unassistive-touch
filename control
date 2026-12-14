@@ -1,5 +1,5 @@
-Package: com.yourname.virtualhome
-Name: VirtualHome
+Package: com.yurk-weaks.virtualhome
+Name: UnAssistive Touch
 Depends: mobilesubstrate
 Version: 1.0.0
 Architecture: iphoneos-arm
