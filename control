@@ -4,6 +4,6 @@ Depends: mobilesubstrate
 Version: 1.0.0
 Architecture: iphoneos-arm
 Description: Floating on-screen Home button for iOS 4
-Maintainer: Your Name <you@example.com>
-Author: Your Name <you@example.com>
+Maintainer: yurk-weaks
+Author: yurk-weaks
 Section: Tweaks
