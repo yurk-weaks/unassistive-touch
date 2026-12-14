@@ -1,11 +1,12 @@
 ARCHS = armv7
 TARGET = iphone:4.2:4.0
 
-include theos/makefiles/common.mk
+include $(THEOS)/makefiles/common.mk
 
-TWEAK_NAME = UnAssistive Touch
-VirtualHome_FILES = Tweak.xm
-VirtualHome_FRAMEWORKS = UIKit QuartzCore
+TWEAK_NAME = UnAssistiveTouch
+
+UnAssistiveTouch_FILES = Tweak.xm
+UnAssistiveTouch_FRAMEWORKS = UIKit QuartzCore CoreGraphics
 
 include $(THEOS_MAKE_PATH)/tweak.mk
 
