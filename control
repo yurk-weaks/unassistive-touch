@@ -3,7 +3,7 @@ Name: UnAssistive Touch
 Depends: mobilesubstrate
 Version: 1.0.0
 Architecture: iphoneos-arm
-Description: Floating on-screen Home button for iOS 4
+Description: an assistive touch like tweak for ios 4, except it can only do single press, double press, and voice control (i havent done triple click srry)
 Maintainer: yurk-weaks
 Author: yurk-weaks
 Section: Tweaks
