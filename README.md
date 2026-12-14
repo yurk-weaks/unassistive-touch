@@ -1,2 +1,3 @@
 # unassistive-touch
-an assistive touch like tweak for ios 4, except it canonly do single press, double press, and voice control
+an assistive touch like tweak for ios 4, except it can only do single press, double press, and voice control
+(i havent done triple click srry)
