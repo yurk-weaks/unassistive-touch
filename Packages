@@ -1,0 +1,13 @@
+Package: com.yurk-weaks.unassistivetouch
+Name: UnAssistive Touch
+Version: 1.0.0-1+debug
+Architecture: iphoneos-arm
+Description: An AssistiveTouch-like tweak for iOS 4 with single press, double press, and Voice Control.
+Maintainer: yurk-weaks
+Author: yurk-weaks
+Section: Tweaks
+Depends: mobilesubstrate
+Filename: debs/com.yurk-weaks.unassistivetouch_1.0.0-1+debug_iphoneos-arm.deb
+Size: 8150
+MD5sum: 3fccfa9ae3469af7d7c1101c99f182fb
+SHA256: 3ad21ccc1cc422a309ef0ae1287cac49c69663fd32f18cf626169f4391b089ae
