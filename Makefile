@@ -3,7 +3,7 @@ TARGET = iphone:4.2:4.0
 
 include theos/makefiles/common.mk
 
-TWEAK_NAME = VirtualHome
+TWEAK_NAME = UnAssistive Touch
 VirtualHome_FILES = Tweak.xm
 VirtualHome_FRAMEWORKS = UIKit QuartzCore
 
