@@ -1,4 +1,5 @@
-// VirtualHome
+// Ignore the self comments lol 
+// UnAssistive Touch
 // Floating, system-wide digital Home button for iOS 4.2.x (armv7).
 // Built with Logos / Theos. Manual reference counting only (no ARC).
 
